@@ -1,0 +1,9 @@
+{
+  "name": "coffeebreww",
+  "version": "1.0.0",
+  "description": "CoffeeBreww Specialty Coffee & Cafe Web App with Neon PostgreSQL",
+  "author": "Auriel Saturlah (241011700417)",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
